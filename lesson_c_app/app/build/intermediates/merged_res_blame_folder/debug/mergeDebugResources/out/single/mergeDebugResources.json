@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.example.secretlab.app-debug-63:/xml_backup_rules.xml.flat",
+        "source": "com.example.secretlab.app-main-65:/xml/backup_rules.xml"
+    }
+]
